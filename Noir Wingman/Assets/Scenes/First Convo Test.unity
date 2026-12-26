@@ -998,11 +998,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1148073276693676413, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.1
+      value: 0.9
       objectReference: {fileID: 0}
     - target: {fileID: 1148073276693676413, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.1
+      value: 1.4
       objectReference: {fileID: 0}
     - target: {fileID: 1148073276693676413, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_AnchoredPosition.y
@@ -1145,7 +1145,7 @@ PrefabInstance:
     - target: {fileID: 4919551888452831868, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 63461fa702ccaad47a25080b91f759a6, type: 3}
+      objectReference: {fileID: 1631429514, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: patronMenu
       value: 
@@ -1551,24 +1551,24 @@ MonoBehaviour:
       Value:
         _serializedList:
         - Key: Happy
-          Value: {fileID: 21300000, guid: 2da0b865dadba2048aa66a1d2368ceac, type: 3}
+          Value: {fileID: -434946781, guid: 6f6613f94740fcf4fb22290c11353652, type: 3}
         - Key: Neutral
-          Value: {fileID: 21300000, guid: 85ebe2240f23d7e44a0a02e8cbf0278b, type: 3}
+          Value: {fileID: -219432519, guid: 6f6613f94740fcf4fb22290c11353652, type: 3}
         - Key: Angry
-          Value: {fileID: 21300000, guid: cc6a3e5a45f152a41bd307e7aa634d6c, type: 3}
+          Value: {fileID: 919329478, guid: 6f6613f94740fcf4fb22290c11353652, type: 3}
         - Key: Sad
-          Value: {fileID: 21300000, guid: 79437ab624607f747819272125f422d4, type: 3}
+          Value: {fileID: -554090727, guid: 6f6613f94740fcf4fb22290c11353652, type: 3}
     - Key: Eoin Richardson
       Value:
         _serializedList:
         - Key: Happy
-          Value: {fileID: 21300000, guid: 5cd0b3ccf44fd61488ec5b61ba586fe4, type: 3}
+          Value: {fileID: -583348901, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
         - Key: Neutral
-          Value: {fileID: 21300000, guid: 63461fa702ccaad47a25080b91f759a6, type: 3}
+          Value: {fileID: -939513213, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
         - Key: Angry
-          Value: {fileID: 21300000, guid: 7a5f893b979883949b521d9c42f74769, type: 3}
+          Value: {fileID: 2105647404, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
         - Key: Sad
-          Value: {fileID: 21300000, guid: f0d0a9fd13810b845a5c3e99cfae3bac, type: 3}
+          Value: {fileID: 1631429514, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
     - Key: Willy Goldbern
       Value:
         _serializedList:
@@ -1607,9 +1607,9 @@ MonoBehaviour:
     - Key: Detective Juels
       Value: {x: 1, y: 1, z: 1}
     - Key: Daria Scarletta
-      Value: {x: 1, y: 0.75, z: 1}
+      Value: {x: 1.4, y: 1, z: 1}
     - Key: Eoin Richardson
-      Value: {x: 1, y: 0.75, z: 1}
+      Value: {x: 0.9, y: 1.1, z: 1}
     - Key: Willy Goldbern
       Value: {x: 1.05, y: 1, z: 1}
     - Key: Sam Diggums
@@ -4866,7 +4866,7 @@ RectTransform:
   m_GameObject: {fileID: 1382237007}
   m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
   m_LocalPosition: {x: 0, y: 0, z: 0}
-  m_LocalScale: {x: 1.05, y: 1, z: 1}
+  m_LocalScale: {x: 0.9, y: 1.1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 1428791115}
@@ -4917,7 +4917,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 138898011, guid: 1d0954be3f94ba24fb3afa6cbfc32030, type: 3}
+  m_Sprite: {fileID: -939513213, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -5411,11 +5411,11 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 1148073276693676413, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_LocalScale.x
-      value: 1.4
+      value: 1.2
       objectReference: {fileID: 0}
     - target: {fileID: 1148073276693676413, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_LocalScale.y
-      value: 1.4
+      value: 1.8
       objectReference: {fileID: 0}
     - target: {fileID: 1883840097947727011, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_text
@@ -5540,7 +5540,7 @@ PrefabInstance:
     - target: {fileID: 4919551888452831868, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_Sprite
       value: 
-      objectReference: {fileID: 21300000, guid: 85ebe2240f23d7e44a0a02e8cbf0278b, type: 3}
+      objectReference: {fileID: -284570277, guid: 87489ac49dd42e440a79bc9acc832f48, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: patronMenu
       value: 
@@ -5553,6 +5553,10 @@ PrefabInstance:
       propertyPath: MyConversationTSV
       value: 
       objectReference: {fileID: 4900000, guid: df17edda725ee714da69afb2a354e034, type: 3}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: MyEndConversationsTSV
+      value: 
+      objectReference: {fileID: 4900000, guid: 985fc229d9f45ad4eba52c022036c8b5, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyIntroConversationTSV
       value: 
@@ -6658,11 +6662,15 @@ PrefabInstance:
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV
       value: 
-      objectReference: {fileID: 4900000, guid: 3a8efa370a9a4e34197dfff0f7da76e5, type: 3}
+      objectReference: {fileID: 4900000, guid: 2bf257411ea94744885700f431e95cbc, type: 3}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: MyEndConversationsTSV
+      value: 
+      objectReference: {fileID: 4900000, guid: bc316f7bd6a676348b962d5ec9847c99, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyIntroConversationTSV
       value: 
-      objectReference: {fileID: 4900000, guid: bdcddca5f50aeb641918386a550faf27, type: 3}
+      objectReference: {fileID: 4900000, guid: 88b04e0d58a4c644a8e62be819a2cf17, type: 3}
     - target: {fileID: 6704519722710666734, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: m_Name
       value: Willie Holder
@@ -7739,6 +7747,10 @@ PrefabInstance:
       propertyPath: MyConversationTSV
       value: 
       objectReference: {fileID: 4900000, guid: b80ae560d728a784fa857e4b23708c65, type: 3}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: MyEndConversationsTSV
+      value: 
+      objectReference: {fileID: 4900000, guid: 602641f891765424c87256cefb3dfc4a, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyIntroConversationTSV
       value: 
