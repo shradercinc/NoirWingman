@@ -126,10 +126,13 @@ public class selectPerson : ButtonMaster
             tname = preparsed[i, 0].Trim(' ');
 
             tprompt = preparsed[i, 1].Trim(' ');
-
+            
             treaction = preparsed[i, 2].Split("|");
             for (int s = 0; s < treaction.Length; s++) treaction[s] = treaction[s].Trim('"', ' ');
-
+            print(preparsed[i, 4]);
+            print(preparsed[i, 1]);
+            print(preparsed[i, 2]);
+            print(preparsed[i, 3]);
             texpression = preparsed[i, 3].Split("|");
             for (int s = 0; s < texpression.Length; s++) texpression[s] = texpression[s].Trim('"', ' '); 
 
