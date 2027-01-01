@@ -19,6 +19,9 @@ public class promptManager : MonoBehaviour
     [SerializeField] GameObject promptHolder;
     [SerializeField] public TMP_Text patienceHolder;
 
+    int CondsToMeet = 0;
+    int CondsMet = 0;
+
     private void Awake()
     {
         instance = this;
@@ -31,56 +34,56 @@ public class promptManager : MonoBehaviour
         {
             if (newConvo[i].conditionVar[0] != "Null")
             {
+                CondsToMeet = newConvo[i].conditionVar.Length;
+                CondsMet = 0;
                 print(newConvo[i].dialogueName + " has " + newConvo[i].conditionVar.Length + " conditionals");
                 for (int j = 0; j < newConvo[i].conditionVar.Length; j++)
                 {
-
+                    
                     switch (newConvo[i].conditionOpr[j])
                     {
                         case "Eq":
                             if (currentPerson.dialogVars[newConvo[i].conditionVar[j]] == newConvo[i].conditionVal[j])
-                            {                        
-                                CreateChoice(newConvo[i]);
+                            {
+                                CondsMet++;
                                 print("equal");
                             }
-                            print("not equal");
+                            else print("not equal");
+
                             break;
                         case "Gt":
                             if (currentPerson.dialogVars[newConvo[i].conditionVar[j]] > newConvo[i].conditionVal[j])
                             {
-                                CreateChoice(newConvo[i]);
+                                CondsMet++;
                                 print("greater than");
-                            }
-                            print("not greater than");
+                            } else print("not greater than");
                             break;
                         case "Egt":
                             if (currentPerson.dialogVars[newConvo[i].conditionVar[j]] >= newConvo[i].conditionVal[j])
                             {
-                                CreateChoice(newConvo[i]);
+                                CondsMet++;
                                 print("equal/greater than");
-                            }
-                            print("not equal greater than");
+                            } else print("not equal greater than");
                             break;
                         case "Lt":
                             if (currentPerson.dialogVars[newConvo[i].conditionVar[j]] < newConvo[i].conditionVal[j])
-                            {                               
-                                CreateChoice(newConvo[i]);
+                            {
+                                CondsMet++;
                                 print("Less than");
-                            }
-                            print("not less than");
+                            } else print("not less than");
                             break;
                         case "Elt":
                             if (currentPerson.dialogVars[newConvo[i].conditionVar[j]] < newConvo[i].conditionVal[j])
                             {
-                                CreateChoice(newConvo[i]);
+                                CondsMet++;
                                 print("equal/less than");
-                            }
-                            print("not equal less than");
+                            } else print("not equal less than");
                             break;
                         default:
                             throw new ArgumentException("syntax error " + newConvo[i].conditionOpr + " is non-functional operator");
                     }
                 }
+                if (CondsMet == CondsToMeet) CreateChoice(newConvo[i]);
             }
             else
             {
