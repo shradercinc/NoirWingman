@@ -65,7 +65,7 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_Sprite: {fileID: 0}
+  m_Sprite: {fileID: -2413806693520163455, guid: a86470a33a6bf42c4b3595704624658b, type: 3}
   m_Type: 0
   m_PreserveAspect: 0
   m_FillCenter: 1
@@ -220,6 +220,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 1659899074053587052}
+  - component: {fileID: 2229068147067225546}
   m_Layer: 5
   m_Name: Clock
   m_TagString: Untagged
@@ -245,6 +246,28 @@ Transform:
   - {fileID: 4025475716424969905}
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &2229068147067225546
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8882893016008699089}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d38cc5fc134e87848b40a7612fd75e9e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  isTemp: 0
+  curve:
+    serializedVersion: 2
+    m_Curve: []
+    m_PreInfinity: 2
+    m_PostInfinity: 2
+    m_RotationOrder: 4
+  fadeTimerMax: 0
+  Display: {fileID: 0}
+  Background: {fileID: 0}
 --- !u!1 &9078907827723271411
 GameObject:
   m_ObjectHideFlags: 0

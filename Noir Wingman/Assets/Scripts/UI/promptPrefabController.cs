@@ -33,6 +33,11 @@ public class promptPrefabController : ButtonMaster
 
     }
 
+    IEnumerator Transition()
+    {
+        yield return null;
+    }
+
     public override void OnPointerEnter(PointerEventData data)
     {
         base.OnPointerEnter(data);
