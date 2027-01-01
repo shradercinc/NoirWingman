@@ -1159,6 +1159,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 4900000, guid: e424445d7b9f5c44486b59f7b7b6f5a5, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: MyEndConversationsTSV
+      value: 
+      objectReference: {fileID: 4900000, guid: 80561ad6131f1de48aeb845113ff52ef, type: 3}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyIntroConversationTSV
       value: 
       objectReference: {fileID: 4900000, guid: ed1746e67cd449d44acf5047418eebc9, type: 3}
@@ -7746,7 +7750,7 @@ PrefabInstance:
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV
       value: 
-      objectReference: {fileID: 4900000, guid: b80ae560d728a784fa857e4b23708c65, type: 3}
+      objectReference: {fileID: 4900000, guid: 1dac1552ff24de04498cdf1f3ad7555d, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyEndConversationsTSV
       value: 
