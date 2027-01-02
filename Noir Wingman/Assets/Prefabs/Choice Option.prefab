@@ -227,6 +227,9 @@ MonoBehaviour:
   patienceValue: {fileID: 7193732550073564139}
   hasReadOverlay: {fileID: 1578108450263092041}
   boxOutline: {fileID: 7478267435394215818}
+  tempClockPrefab: {fileID: 8882893016008699089, guid: 87184e967208f0242adc1aa688adf349, type: 3}
+  transTimerMax: 1
+  tempClockPos: {x: -800, y: 300, z: 0}
 --- !u!1 &8950108143066068386
 GameObject:
   m_ObjectHideFlags: 0

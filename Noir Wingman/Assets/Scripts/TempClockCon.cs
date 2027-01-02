@@ -16,17 +16,14 @@ public class TempClockCon : MonoBehaviour
     [SerializeField] Image Icon;
 
 
-    // Start is called before the first frame update
-    void Start()
-    {
-        
-    }
-
-    public void TempInstantiate(float NTimer, Color NColor, bool Tempcheck)
+    public void TempInstantiate(float NTimer, Color NColor, bool Tempcheck, int patienceDec)
     {
         isTemp = Tempcheck;
         fadeTimerMax = NTimer; 
         Background.color = NColor;
+        if(patienceDec < 0) Display.text = "+" + (patienceDec * -1).ToString();
+        else Display.text = "-" + patienceDec.ToString();
+
     }
 
     // Update is called once per frame
@@ -36,7 +33,7 @@ public class TempClockCon : MonoBehaviour
         {
             fadetimer += Time.deltaTime;
             if (fadetimer > fadeTimerMax) fadetimer = fadeTimerMax;
-            float newRatio = fadetimer / fadeTimerMax;
+            float newRatio = 1 - (fadetimer / fadeTimerMax);
             Icon.color = new Color(Icon.color.r, Icon.color.g, Icon.color.b, newRatio);
             Background.color = new Color(Background.color.r, Background.color.g, Background.color.b, newRatio);
             Display.color = new Color(Display.color.r, Display.color.g, Display.color.b, newRatio);

@@ -18,7 +18,7 @@ public class promptManager : MonoBehaviour
     List<GameObject> listOfPrompts = new List<GameObject>();
     [SerializeField] GameObject promptHolder;
     [SerializeField] public TMP_Text patienceHolder;
-
+    public bool canSelect = true;
     int CondsToMeet = 0;
     int CondsMet = 0;
 
