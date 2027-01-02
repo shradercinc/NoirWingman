@@ -30,7 +30,7 @@ public class promptManager : MonoBehaviour
     public void LoadNewConvo(List<DialogueContainer> newConvo)
     {
         print("Loading new Convo...");
-        for (int i = 0; i < newConvo.Count - 1; i++) 
+        for (int i = 0; i < newConvo.Count; i++) 
         {
             if (newConvo[i].conditionVar[0] != "Null")
             {

@@ -1151,6 +1151,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 1631429514, guid: 02903e7678597a64ba9c76b97fad311b, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: patience
+      value: 8
+      objectReference: {fileID: 0}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: patronMenu
       value: 
       objectReference: {fileID: 723553320}
@@ -1158,6 +1162,14 @@ PrefabInstance:
       propertyPath: promptMenu
       value: 
       objectReference: {fileID: 2087195548}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: TempEndString
+      value: "You keep up with Sam after he gives you the intel you were looking
+        for. \n\nThe two of them start quietly going on coffee dates, off the clock,
+        as Eoin Insists.\nThe rumor mill starts of course, you don't enjoy hearing
+        about the young rookie getting hounded but Sam makes sure to tell you he's
+        being protected. "
+      objectReference: {fileID: 0}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV
       value: 
@@ -1929,6 +1941,81 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 607814428}
   m_CullTransparentMesh: 1
+--- !u!1 &635459481
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 635459482}
+  - component: {fileID: 635459484}
+  - component: {fileID: 635459483}
+  m_Layer: 5
+  m_Name: Image
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!224 &635459482
+RectTransform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 635459481}
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1361519690}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+  m_AnchorMin: {x: 0.5, y: 0.5}
+  m_AnchorMax: {x: 0.5, y: 0.5}
+  m_AnchoredPosition: {x: 0, y: 0}
+  m_SizeDelta: {x: 1150, y: 770}
+  m_Pivot: {x: 0.5, y: 0.5}
+--- !u!114 &635459483
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 635459481}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fe87c0e1cc204ed48ad3b37840f39efc, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  m_Material: {fileID: 0}
+  m_Color: {r: 0.31132078, g: 0.31132078, b: 0.31132078, a: 0.8}
+  m_RaycastTarget: 1
+  m_RaycastPadding: {x: 0, y: 0, z: 0, w: 0}
+  m_Maskable: 1
+  m_OnCullStateChanged:
+    m_PersistentCalls:
+      m_Calls: []
+  m_Sprite: {fileID: 0}
+  m_Type: 0
+  m_PreserveAspect: 0
+  m_FillCenter: 1
+  m_FillMethod: 4
+  m_FillAmount: 1
+  m_FillClockwise: 1
+  m_FillOrigin: 0
+  m_UseSpriteMesh: 0
+  m_PixelsPerUnitMultiplier: 1
+--- !u!222 &635459484
+CanvasRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 635459481}
+  m_CullTransparentMesh: 1
 --- !u!1 &643918476
 GameObject:
   m_ObjectHideFlags: 0
@@ -2193,8 +2280,8 @@ RectTransform:
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
-  m_AnchoredPosition: {x: 0, y: -53}
-  m_SizeDelta: {x: 1000, y: 50}
+  m_AnchoredPosition: {x: 0, y: 68.8}
+  m_SizeDelta: {x: 934.5, y: 293.7}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &689874033
 MonoBehaviour:
@@ -2218,15 +2305,15 @@ MonoBehaviour:
       m_Calls: []
   m_text: This text is placeholder for a post date summary
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ee9f27fdb3df7ac418870e4a61841c70, type: 2}
+  m_sharedMaterial: {fileID: -1963213264788057560, guid: ee9f27fdb3df7ac418870e4a61841c70, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -2250,7 +2337,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -2293,6 +2380,17 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 689874031}
   m_CullTransparentMesh: 1
+--- !u!114 &715140287 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+  m_PrefabInstance: {fileID: 452998041}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c152339264039746a5c8ff4b4b9dbe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &723553320
 GameObject:
   m_ObjectHideFlags: 0
@@ -2650,7 +2748,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &808627185
 RectTransform:
   m_ObjectHideFlags: 0
@@ -2982,6 +3080,8 @@ MonoBehaviour:
   POIList:
   - {fileID: 244739104}
   - {fileID: 1199504419}
+  - {fileID: 715140287}
+  - {fileID: 1021082416}
   TitleCommandText: {fileID: 2127591694}
   voteTabText: {fileID: 2032235286}
   NoirOverlay: {fileID: 1896244084}
@@ -3361,7 +3461,7 @@ GameObject:
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
-  m_IsActive: 1
+  m_IsActive: 0
 --- !u!224 &886821099
 RectTransform:
   m_ObjectHideFlags: 0
@@ -3661,6 +3761,17 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1021082416 stripped
+MonoBehaviour:
+  m_CorrespondingSourceObject: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+  m_PrefabInstance: {fileID: 1508852695}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 6c152339264039746a5c8ff4b4b9dbe1, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1117853494
 GameObject:
   m_ObjectHideFlags: 0
@@ -4674,6 +4785,7 @@ RectTransform:
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
+  - {fileID: 635459482}
   - {fileID: 1522552980}
   - {fileID: 808627185}
   - {fileID: 689874032}
@@ -5550,6 +5662,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: -284570277, guid: 87489ac49dd42e440a79bc9acc832f48, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: patience
+      value: 10
+      objectReference: {fileID: 0}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: patronMenu
       value: 
       objectReference: {fileID: 723553320}
@@ -5558,9 +5674,22 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 2087195548}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: TempEndString
+      value: 'Your office lies empty
+
+
+        A missing private eye? A missing officer?
+        A mysterious lady in red all the pigs in attendance mysteriously forgot about
+        when they were questioned. There''s a lot of loose ends here.
+
+
+        But
+        you wont be the one that ties them together.'
+      objectReference: {fileID: 0}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV
       value: 
-      objectReference: {fileID: 4900000, guid: df17edda725ee714da69afb2a354e034, type: 3}
+      objectReference: {fileID: 4900000, guid: 773557119a26ad644968a9178aabe1e3, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyEndConversationsTSV
       value: 
@@ -5640,17 +5769,17 @@ MonoBehaviour:
   m_OnCullStateChanged:
     m_PersistentCalls:
       m_Calls: []
-  m_text: Congratulations                  You've Reached the Demo's End
+  m_text: The night draws to a close...
   m_isRightToLeft: 0
-  m_fontAsset: {fileID: 11400000, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
-  m_sharedMaterial: {fileID: 2180264, guid: 8f586378b4e144a9851e7b34d9b748ee, type: 2}
+  m_fontAsset: {fileID: 11400000, guid: ee9f27fdb3df7ac418870e4a61841c70, type: 2}
+  m_sharedMaterial: {fileID: -1963213264788057560, guid: ee9f27fdb3df7ac418870e4a61841c70, type: 2}
   m_fontSharedMaterials: []
   m_fontMaterial: {fileID: 0}
   m_fontMaterials: []
   m_fontColor32:
     serializedVersion: 2
-    rgba: 4278190080
-  m_fontColor: {r: 0, g: 0, b: 0, a: 1}
+    rgba: 4294967295
+  m_fontColor: {r: 1, g: 1, b: 1, a: 1}
   m_enableVertexGradient: 0
   m_colorMode: 3
   m_fontColorGradient:
@@ -6402,8 +6531,8 @@ GameObject:
   - component: {fileID: 1920330022}
   - component: {fileID: 1920330026}
   - component: {fileID: 1920330025}
-  - component: {fileID: 1920330024}
   - component: {fileID: 1920330023}
+  - component: {fileID: 1920330027}
   m_Layer: 5
   m_Name: ResetButton
   m_TagString: Untagged
@@ -6446,22 +6575,6 @@ MonoBehaviour:
   m_EffectColor: {r: 0, g: 0, b: 0, a: 0.5}
   m_EffectDistance: {x: -2, y: 2}
   m_UseGraphicAlpha: 1
---- !u!114 &1920330024
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 1920330021}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: b0346b0007d302c41ac53856327108f5, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  mouseOver: 0
-  disabledOnStart: 0
-  backgroundRect: {fileID: 1920330025}
-  hoverMod: 1.05
 --- !u!114 &1920330025
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -6500,6 +6613,23 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 1920330021}
   m_CullTransparentMesh: 1
+--- !u!114 &1920330027
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1920330021}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 587775b9220cb24479ae323e1ee72048, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  mouseOver: 0
+  disabledOnStart: 0
+  backgroundRect: {fileID: 0}
+  hoverMod: 1.05
+  sceneToLoad: Main Menu
 --- !u!224 &1936948444 stripped
 RectTransform:
   m_CorrespondingSourceObject: {fileID: 3056390580581331858, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
@@ -6656,6 +6786,10 @@ PrefabInstance:
       value: 
       objectReference: {fileID: 138898011, guid: 1d0954be3f94ba24fb3afa6cbfc32030, type: 3}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
+      propertyPath: patience
+      value: 9
+      objectReference: {fileID: 0}
+    - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: patronMenu
       value: 
       objectReference: {fileID: 723553320}
@@ -6665,7 +6799,14 @@ PrefabInstance:
       objectReference: {fileID: 2087195548}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: TempEndString
-      value: Why would you pair a cop with an ex con?
+      value: 'It takes a few more days of badgering your old partner to get him to
+        slide you a few meager notes, alongeside a healthy amount of snide comments.
+
+
+        Maybe
+        you had too much of a soft spot for ''opposites attract'', Maybe the old
+        bartender slung something extra heavy into your glass. Reguardless it''ll
+        be hard to live this one down.'
       objectReference: {fileID: 0}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV
@@ -7750,7 +7891,11 @@ PrefabInstance:
       objectReference: {fileID: 2087195548}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: TempEndString
-      value: Maybe she'll get a good scoop out of it
+      value: "Sam holds up his end of the bargin, files in hand you continue your
+        investigation, keeping an ear to how Miss Meadows took to your former partner.
+        \n\nBy all means it was a decent date, or at least that's what Sam says.
+        But the gal had some exuses ready, conflict of interest and the like. Looks
+        like love illudes this city once again. "
       objectReference: {fileID: 0}
     - target: {fileID: 5996399423412164563, guid: 359f3e10c8a0e22408392dcc3da5fd26, type: 3}
       propertyPath: MyConversationTSV

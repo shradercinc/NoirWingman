@@ -235,7 +235,7 @@ public class DialogController : MonoBehaviour
     }
 
     void Update()
-    {
+    { 
         if (inUse && (Input.GetKeyDown(KeyCode.Return) || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.Mouse0))) 
         {
             progress++;

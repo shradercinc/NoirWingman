@@ -83,8 +83,7 @@ public class selectPerson : ButtonMaster
     bool throbI = false;
 
     bool POIIntroComplete = false;
-
-    [SerializeField] public string TempEndString;
+    [TextArea] public string TempEndString;
 
     public override void Start()
     {
@@ -158,13 +157,14 @@ public class selectPerson : ButtonMaster
 
             teffOpr = preparsed[i, 8].Split("|");
 
+            print(preparsed[i, 9]);
             prep = preparsed[i,9].Split("|");
             teffVal = new int[prep.Length];
             for (int s = 0; s < prep.Length; s++) teffVal[s] = int.Parse(prep[s]);
 
             prep = preparsed[i, 10].Split("|");
             tposition = new int[prep.Length];
-            //print(tname + ": " + prep.Length + "/" + treaction.Length);
+            print(tname + ": " + prep.Length + "/" + treaction.Length);
             for (int j = 0; j < prep.Length; j++)tposition[j] = int.Parse(prep[j]);
 
 
